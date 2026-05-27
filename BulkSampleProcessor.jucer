@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="NTe0XB0ij" name="BulkSampleProcessor" projectType="guiapp"
+              version="1.0.0" juceFolder="../../../juce" bundleIdentifier="com.juce.bulksampleprocessor"
+              companyName="Raw Material Software Limited" companyCopyright="Raw Material Software Limited"
+              useAppConfig="0" addUsingNamespaceToJuceHeader="1" jucerFormatVersion="1">
+  <EXPORTFORMATS>
+    <VS2026 targetFolder="Builds/VisualStudio2026" smallIcon="c97aUr" bigIcon="c97aUr"
+            extraCompilerFlags="/w44265 /w45038 /w44062">
+      <CONFIGURATIONS>
+        <CONFIGURATION name="Debug" isDebug="1" targetName="BulkSampleProcessor"/>
+        <CONFIGURATION name="Release" isDebug="0" targetName="BulkSampleProcessor"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_opengl" path="../../modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../modules"/>
+        <MODULEPATH id="juce_graphics" path="../../modules"/>
+        <MODULEPATH id="juce_events" path="../../modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../modules"/>
+        <MODULEPATH id="juce_cryptography" path="../../modules"/>
+        <MODULEPATH id="juce_core" path="../../modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../modules"/>
+        <MODULEPATH id="juce_audio_basics" path="../../modules"/>
+        <MODULEPATH id="juce_dsp" path="../../modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../../modules"/>
+      </MODULEPATHS>
+    </VS2026>
+  </EXPORTFORMATS>
+  <MAINGROUP id="YdWL7hi7p" name="BulkSampleProcessor">
+    <GROUP id="{CFED5B3D-D1D8-0F3F-4D67-B2A810D057EF}" name="Source">
+      <GROUP id="{5AA0A635-E175-6EC0-362A-3DCF7A7C8D95}" name="Engine">
+        <FILE id="cpIO8f" name="AudioFileRenderer.cpp" compile="1" resource="0"
+              file="Source/Engine/AudioFileRenderer.cpp"/>
+        <FILE id="ChnSrc" name="ChainAudioSource.h" compile="0" resource="0"
+              file="Source/Engine/ChainAudioSource.h"/>
+        <FILE id="fdpLL4" name="AudioFileRenderer.h" compile="0" resource="0"
+              file="Source/Engine/AudioFileRenderer.h"/>
+        <FILE id="veEClP" name="BatchProcessor.cpp" compile="1" resource="0"
+              file="Source/Engine/BatchProcessor.cpp"/>
+        <FILE id="BRP05v" name="BatchProcessor.h" compile="0" resource="0"
+              file="Source/Engine/BatchProcessor.h"/>
+        <FILE id="L0qobm" name="ParameterAutomation.cpp" compile="1" resource="0"
+              file="Source/Engine/ParameterAutomation.cpp"/>
+        <FILE id="BoetNH" name="ParameterAutomation.h" compile="0" resource="0"
+              file="Source/Engine/ParameterAutomation.h"/>
+        <FILE id="TB0lzC" name="PluginChain.cpp" compile="1" resource="0" file="Source/Engine/PluginChain.cpp"/>
+        <FILE id="vAdTG2" name="PluginChain.h" compile="0" resource="0" file="Source/Engine/PluginChain.h"/>
+        <FILE id="IPGrph" name="IProcessingGraph.h" compile="0" resource="0"
+              file="Source/Engine/IProcessingGraph.h"/>
+        <FILE id="LinChn" name="LinearPluginChain.h" compile="0" resource="0"
+              file="Source/Engine/LinearPluginChain.h"/>
+        <FILE id="GrNode" name="GraphNode.h" compile="0" resource="0" file="Source/Engine/GraphNode.h"/>
+        <FILE id="GrConn" name="GraphConnection.h" compile="0" resource="0"
+              file="Source/Engine/GraphConnection.h"/>
+        <FILE id="WrGnSt" name="WireGainStager.h" compile="0" resource="0"
+              file="Source/Engine/WireGainStager.h"/>
+        <FILE id="GnStPr" name="GainStageProcessor.h" compile="0" resource="0"
+              file="Source/Engine/GainStageProcessor.h"/>
+        <FILE id="PrSsSn" name="ProcessingSession.h" compile="0" resource="0"
+              file="Source/Engine/ProcessingSession.h"/>
+        <FILE id="RndrTl" name="RenderTimeline.h" compile="0" resource="0"
+              file="Source/Engine/RenderTimeline.h"/>
+        <FILE id="NdGrCp" name="NodePluginGraph.cpp" compile="1" resource="0"
+              file="Source/Engine/NodePluginGraph.cpp"/>
+        <FILE id="NdGrHh" name="NodePluginGraph.h" compile="0" resource="0"
+              file="Source/Engine/NodePluginGraph.h"/>
+        <FILE id="PtMdlH" name="PatchModel.h" compile="0" resource="0" file="Source/Engine/PatchModel.h"/>
+        <FILE id="PtSerH" name="PatchSerializer.h" compile="0" resource="0"
+              file="Source/Engine/PatchSerializer.h"/>
+        <FILE id="PtSerC" name="PatchSerializer.cpp" compile="1" resource="0"
+              file="Source/Engine/PatchSerializer.cpp"/>
+        <FILE id="PtCnvH" name="PatchConverter.h" compile="0" resource="0"
+              file="Source/Engine/PatchConverter.h"/>
+        <FILE id="PtCnvC" name="PatchConverter.cpp" compile="1" resource="0"
+              file="Source/Engine/PatchConverter.cpp"/>
+      </GROUP>
+      <GROUP id="{6F257CD6-CE86-9BBC-54C1-45E43249E414}" name="Plugins">
+        <FILE id="rcuPqK" name="ARAPlugin.cpp" compile="1" resource="0" file="Source/Plugins/ARAPlugin.cpp"/>
+        <FILE id="gR1tiA" name="ARAPlugin.h" compile="0" resource="0" file="Source/Plugins/ARAPlugin.h"/>
+        <FILE id="pov6wS" name="InternalPlugins.cpp" compile="1" resource="0"
+              file="Source/Plugins/InternalPlugins.cpp"/>
+        <FILE id="MV6AI1" name="InternalPlugins.h" compile="0" resource="0"
+              file="Source/Plugins/InternalPlugins.h"/>
+        <FILE id="wwL4tB" name="IOConfigurationWindow.cpp" compile="1" resource="0"
+              file="Source/Plugins/IOConfigurationWindow.cpp"/>
+        <FILE id="wxvaJK" name="IOConfigurationWindow.h" compile="0" resource="0"
+              file="Source/Plugins/IOConfigurationWindow.h"/>
+        <FILE id="kmUcW8" name="PluginGraph.cpp" compile="1" resource="0" file="Source/Plugins/PluginGraph.cpp"/>
+        <FILE id="cbvjhb" name="PluginGraph.h" compile="0" resource="0" file="Source/Plugins/PluginGraph.h"/>
+      </GROUP>
+      <GROUP id="{D892BFB2-FE85-B70F-10D3-450F407E2B3D}" name="UI">
+        <FILE id="CIiDOP" name="BatchQueuePanel.cpp" compile="1" resource="0"
+              file="Source/UI/BatchQueuePanel.cpp"/>
+        <FILE id="p5NzkK" name="BatchQueuePanel.h" compile="0" resource="0"
+              file="Source/UI/BatchQueuePanel.h"/>
+        <FILE id="FJbJAq" name="ChainEditorPanel.cpp" compile="1" resource="0"
+              file="Source/UI/ChainEditorPanel.cpp"/>
+        <FILE id="V0LNK3" name="ChainEditorPanel.h" compile="0" resource="0"
+              file="Source/UI/ChainEditorPanel.h"/>
+        <FILE id="RndOpt" name="RenderOptionsDialog.h" compile="0" resource="0"
+              file="Source/UI/RenderOptionsDialog.h"/>
+        <FILE id="AutoUC" name="AutomationUIController.h" compile="0" resource="0"
+              file="Source/UI/AutomationUIController.h"/>
+        <FILE id="AutoPN" name="AutomationPanel.h" compile="0" resource="0"
+              file="Source/UI/AutomationPanel.h"/>
+        <FILE id="CrvEd" name="SimpleCurveEditorComponent.h" compile="0" resource="0"
+              file="Source/UI/SimpleCurveEditorComponent.h"/>
+        <FILE id="wPgLS9" name="GraphEditorPanel.cpp" compile="1" resource="0"
+              file="Source/UI/GraphEditorPanel.cpp"/>
+        <FILE id="BDMvfT" name="GraphEditorPanel.h" compile="0" resource="0"
+              file="Source/UI/GraphEditorPanel.h"/>
+        <FILE id="GEP2cp" name="GraphEditorPanel2.cpp" compile="1" resource="0"
+              file="Source/UI/GraphEditorPanel2.cpp"/>
+        <FILE id="GEP2hh" name="GraphEditorPanel2.h" compile="0" resource="0"
+              file="Source/UI/GraphEditorPanel2.h"/>
+        <FILE id="AVGs2y" name="MainHostWindow.cpp" compile="1" resource="0"
+              file="Source/UI/MainHostWindow.cpp"/>
+        <FILE id="Ia6Vec" name="MainHostWindow.h" compile="0" resource="0"
+              file="Source/UI/MainHostWindow.h"/>
+        <FILE id="iheGN5" name="MainWindow.cpp" compile="1" resource="0" file="Source/UI/MainWindow.cpp"/>
+        <FILE id="XOmyuK" name="MainWindow.h" compile="0" resource="0" file="Source/UI/MainWindow.h"/>
+        <FILE id="ygZQZ1" name="PluginWindow.h" compile="0" resource="0" file="Source/UI/PluginWindow.h"/>
+      </GROUP>
+      <FILE id="OmIhwQ" name="HostStartup.cpp" compile="1" resource="0" file="Source/HostStartup.cpp"/>
+      <FILE id="BkLgr00" name="BulkLogger.h" compile="0" resource="0" file="Source/BulkLogger.h"/>
+      <FILE id="LgcyHC" name="LegacyHostCompat.cpp" compile="1" resource="0"
+            file="Source/LegacyHostCompat.cpp"/>
+      <GROUP id="{01F39B17-CE35-0084-0EB9-0A5568EA6D44}" name="AppIcon.icon">
+        <GROUP id="{33FB5817-3017-E31C-F692-79C18943F756}" name="Assets">
+          <FILE id="Qqb1Ar" name="juceicon.svg" compile="0" resource="0" file="Source/AppIcon.icon/Assets/juceicon.svg"/>
+          <FILE id="quO9K9" name="pluginhostfg.svg" compile="0" resource="0"
+                file="Source/AppIcon.icon/Assets/pluginhostfg.svg"/>
+        </GROUP>
+        <FILE id="XbiViB" name="icon.json" compile="0" resource="0" file="Source/AppIcon.icon/icon.json"/>
+      </GROUP>
+      <FILE id="c97aUr" name="JUCEAppIcon.png" compile="0" resource="0" file="Source/JUCEAppIcon.png"/>
+    </GROUP>
+    <GROUP id="{F3A12D9E-1B47-4C2A-9E3D-7A8B2C5F0E61}" name="UAD System Profile">
+      <FILE id="UADSyP" name="UADSystemProfile.txt" compile="0" resource="0"
+            file="UAD System Profile/UADSystemProfile.txt"/>
+    </GROUP>
+    <GROUP id="{0A53FD3B-3B34-1CC8-7012-6167C72A8F8D}" name="BinaryData">
+      <FILE id="JbAjlK" name="cassette_recorder.wav" compile="0" resource="1"
+            file="../../JUCE/examples/Assets/cassette_recorder.wav"/>
+      <FILE id="bezY1t" name="cello.wav" compile="0" resource="1" file="../../JUCE/examples/Assets/cello.wav"/>
+      <FILE id="vTpYxw" name="guitar_amp.wav" compile="0" resource="1" file="../../JUCE/examples/Assets/guitar_amp.wav"/>
+      <FILE id="iiYxjN" name="proaudio.path" compile="0" resource="1" file="../../JUCE/examples/Assets/proaudio.path"/>
+      <FILE id="qiq3CL" name="reverb_ir.wav" compile="0" resource="1" file="../../JUCE/examples/Assets/reverb_ir.wav"/>
+      <FILE id="OxBpGk" name="singing.ogg" compile="0" resource="1" file="../../JUCE/examples/Assets/singing.ogg"/>
+    </GROUP>
+  </MAINGROUP>
+  <JUCEOPTIONS JUCE_WASAPI="1" JUCE_DIRECTSOUND="1" JUCE_ALSA="1" JUCE_USE_FLAC="0"
+               JUCE_USE_OGGVORBIS="1" JUCE_USE_CDBURNER="0" JUCE_USE_CDREADER="0"
+               JUCE_USE_CAMERA="0" JUCE_PLUGINHOST_AU="1" JUCE_WEB_BROWSER="0"
+               JUCE_PLUGINHOST_VST3="1" JUCE_PLUGINHOST_LADSPA="1" JUCE_PLUGINHOST_LV2="1"
+               JUCE_ASIO="1"/>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1"/>
+    <MODULE id="juce_core" showAllCode="1"/>
+    <MODULE id="juce_cryptography" showAllCode="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1"/>
+    <MODULE id="juce_dsp" showAllCode="1"/>
+    <MODULE id="juce_events" showAllCode="1"/>
+    <MODULE id="juce_graphics" showAllCode="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1"/>
+    <MODULE id="juce_opengl" showAllCode="1"/>
+  </MODULES>
+  <LIVE_SETTINGS>
+    <OSX/>
+    <WINDOWS/>
+    <LINUX/>
+  </LIVE_SETTINGS>
+</JUCERPROJECT>

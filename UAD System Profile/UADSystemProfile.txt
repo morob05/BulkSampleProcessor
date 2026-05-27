@@ -1,0 +1,219 @@
+Universal Audio Inc.
+UAD System Info					Date: 25 May 2026 4:13:02pm
+---------------------------------------------------------------------------
+			 UAD Software 			
+
+UAD Software Release Version: 		 11.8.3.321 (177761)
+UAD-2 Driver Version: 				 11.8.3.251
+Driver Type: 				 Kernel
+---------------------------------------------------------------------------
+			 UAD Hardware 			
+
+Number of Devices:			 1
+---------------------------------------------------------------------------
+
+Device # :				 1
+Device Type: 				 UAD-2 Internal - OCTO
+Hardware ID: 				 a5c24-bcc8a-1b181-d92c6
+Serial number: 				 22381119100844
+UAD-2 driver version: 			 11.08.251
+DSP Bootloader version: 		 3.00.005
+DSP Framework version: 			 3.15.34200
+FPGA version: 				 0.18.56333
+
+---------------------------------------------------------------------------
+			 Host System Info 			
+
+OS Version: 			 Windows 11
+CPU: 				 Intel(R) Core(TM) i7-6700K CPU @ 4.00GHz 3958 MHz (x8)
+RAM: 				 32707 MB
+
+---------------------------------------------------------------------------
+			 UAD-2 Plug-in Authorizations 			
+
+UAD elysia alpha compressor V2: Demo not started
+UAD SPL Vitalizer MK3-T: Demo (14 days left)
+UAD Shadow Hills Mastering Compressor Class A: Demo not started
+UAD Maag Audio EQ4 MS: Demo not started
+UAD A-Type Multiband Enhancer: Demo not started
+UAD LA-6176 Signature Channel Strip: Authorized for all devices
+UAD Antares Auto-Tune Realtime X: Demo not started
+UAD Hemisphere Mic Collection: Demo not started
+UAD C-Suite C-Max Limiter: Demo not started
+UAD Hitsville Reverb Chambers: Authorized for all devices
+UAD C-Suite C-Axe Guitar Noise Suppressor: Demo not started
+UAD Hitsville EQ Collection: Authorized for all devices
+UAD AMS DMX 15-80 S Digital Delay and Pitch Shifter: Demo not started
+UAD Manley Reference Microphone Preamplifier: Authorized for all devices
+UAD API Vision Channel Strip Collection: Authorized for all devices
+UAD API Preamp: Authorized for all devices
+UAD C-Suite C-Vox Noise and Ambience Reduction: Demo not started
+UAD Neve Dynamics Collection: Demo not started
+UAD Neve 1084 Preamp and EQ: Demo not started
+UAD Avalon VT-737sp Channel Strip: Authorized for all devices
+UAD Oxford SuprEsser DS: Demo not started
+UAD Diezel VH4 Amplifier: Demo not started
+UAD Auto-Tune Realtime Access: Demo not started
+UAD UA 175B and 176 Tube Compressor Collection: Authorized for all devices
+UAD Capitol Chambers: Authorized for all devices
+UAD Tube-Tech CL 1B mk II: Demo not started
+UAD V76 Preamp: Authorized for all devices
+UAD Auto-Tune Realtime Advanced: Demo not started
+UAD Diezel Herbert Amplifier: Demo not started
+UAD Lexicon 480L Digital Reverb and Effects: Authorized for all devices
+UAD Softube Vocoder: Demo not started
+UAD AMS Neve DFC Channel Strip: Demo not started
+UAD Suhr SE100 Amplifier: Demo not started
+UAD bx_masterdesk Classic: Demo not started
+UAD Century Tube Channel Strip: Authorized for all devices
+UAD bx_masterdesk: Demo not started
+UAD Suhr PT100 Amplifier: Demo not started
+UAD Putnam Microphone Collection: Demo not started
+UAD Ampeg SVT-VR Classic Bass Amplifier: Demo not started
+UAD Neve Preamp: Demo not started
+UAD ADA Flanger: Demo not started
+UAD Friedman Buxom Betty Amplifier: Demo not started
+UAD Helios Type 69 Preamp and EQ Collection: Authorized for all devices
+UAD Empirical Labs EL8 Distressor Compressor: Authorized for all devices
+UAD Dytronics Tri-Stereo Chorus: Demo not started
+UAD Gallien-Krueger 800RB Bass Amplifier: Demo not started
+UAD Marshall Plexi Classic Amplifier: Demo not started
+UAD Ocean Way Microphone Collection: Demo not started
+UAD TS Overdrive: Authorized for all devices
+UAD Korg SDD-3000 Digital Delay: Authorized for all devices
+UAD Oxford Dynamic EQ: Demo not started
+UAD Dytronics Cyclosonic Panner: Demo not started
+UAD ENGL Savage 120 Guitar Amplifier: Demo not started
+UAD AMS RMX16 Expanded Digital Reverb: Demo not started
+UAD Pure Plate Reverb: Authorized for all devices
+UAD SSL 4000 G Bus Compressor Collection: Authorized for all devices
+UAD Antares Auto-Tune Realtime: Demo not started
+UAD Eden WT800 Bass Amplifier: Demo not started
+UAD Fuchs Train II Guitar Amplifier: Demo not started
+UAD Moog Multimode Filter Collection: Authorized for all devices
+UAD SSL 4000 E Channel Strip Collection: Authorized for all devices
+UAD OTO Biscuit 8-bit Filter Effects: Demo not started
+UAD Fuchs Overdrive Supreme 50 Amplifier: Demo not started
+UAD bx_subsynth Subharmonic Synth: Demo not started
+UAD API 2500 Bus Compressor: Authorized for all devices
+UAD Sphere Mic Collection: Demo not started
+UAD Chandler Limited Zener Limiter: Demo not started
+UAD ADA STD-1 Stereo Tapped Delay: Demo not started
+UAD Manley VOXBOX Channel Strip: Authorized for all devices
+UAD Ampeg B15N Bass Amplifier: Demo not started
+UAD Galaxy Tape Echo: Authorized for all devices
+UAD Studio D Chorus: Authorized for all devices
+UAD Brigade Chorus: Authorized for all devices
+UAD Fender 55 Tweed Deluxe Amplifier: Authorized for all devices
+UAD Chandler Limited Curve Bender EQ: Demo not started
+UAD Oxford Limiter V2: Demo not started
+UAD Oxford Envolution Envelope Shaper: Demo not started
+UAD bx_digital V3 EQ Collection: Demo not started
+UAD Marshall JMP 2203 Amplifier: Demo not started
+UAD Oxide Tape Recorder: Authorized for all devices
+UAD Eventide H910 Harmonizer: Demo not started
+UAD Marshall Bluesbreaker 1962 Amplifier: Demo not started
+UAD Marshall Silver Jubilee 2555 Amplifier: Demo not started
+UAD AKG BX 20 Spring Reverb: Authorized for all devices
+UAD Tube-Tech EQ Collection: Demo not started
+UAD Ampeg SVT-VR Bass Amplifier: Demo not started
+UAD Ampeg SVT-3 Pro Bass Amplifier: Demo not started
+UAD Neve 88RS Channel Strip Collection: Authorized for all devices
+UAD Marshall Plexi Super Lead 1959 Amplifier: Demo not started
+UAD Tube-Tech CL 1B Compressor: Demo not started
+UAD Ibanez Tube Screamer TS808 Overdrive: Demo not started
+UAD Raw Distortion: Authorized for all devices
+UAD Bermuda Triangle Distortion: Authorized for all devices
+UAD Friedman Amplifiers Collection: Demo not started
+UAD Sound Machine Wood Works: Demo not started
+UAD Manley Variable Mu Limiter: Authorized for all devices
+UAD Vertigo VSC-2 Compressor: Demo not started
+UAD Vertigo VSM-3 Saturator: Demo not started
+UAD Massenburg DesignWorks MDWEQ5 EQ: Demo not started
+UAD AMS RMX16 Digital Reverb: Demo not started
+UAD Summit Audio TLA-100A Compressor: Demo not started
+UAD elysia alpha compressor: Demo not started
+UAD elysia mpressor: Demo not started
+UAD Thermionic Culture Vulture Distortion: Authorized for all devices
+UAD Tonelux Tilt EQ: Demo not started
+UAD Valley People Dyna-mite Dynamics: Demo not started
+UAD Neve 1073 Preamp and EQ Collection: Authorized for all devices
+UAD Chandler GAV19T Guitar Amplifier: Demo not started
+UAD bx_refinement: Demo not started
+UAD bx_saturator V2: Demo not started
+UAD UA 610-A Tube Preamp and EQ: Authorized for all devices
+UAD UA 610-B Tube Preamp and EQ: Authorized for all devices
+UAD Dangerous BAX EQ Collection: Demo not started
+UAD Fairchild Tube Limiter Collection: Authorized for all devices
+UAD Maag EQ4 EQ: Demo not started
+UAD API Vision Channel Strip Legacy: Authorized for all devices
+UAD ENGL 646 VS Guitar Amplifier: Demo not started
+UAD ENGL 765 RT Guitar Amplifier: Demo not started
+UAD bx_tuner: Demo not started
+UAD Pultec Passive EQ Collection: Authorized for all devices
+UAD Millennia NSEQ-2 EQ: Demo not started
+UAD Ocean Way Studios Room Modeler: Authorized for all devices
+UAD Oxford Inflator: Demo not started
+UAD SPL TwinTube Saturation: Demo not started
+UAD Teletronix LA-2A Leveler Collection: Authorized for all devices
+UAD API 500 EQ Collection: Authorized for all devices
+UAD Softube Vintage Amp Room: Demo not started
+UAD Softube Metal Amp Room: Demo not started
+UAD Softube Bass Amp Room: Demo not started
+UAD Precision K-Stereo Ambience Recovery: Authorized for all devices
+UAD Shadow Hills Mastering Compressor: Demo not started
+UAD Oxford EQ: Demo not started
+UAD UA 1176 Limiter Collection: Authorized for all devices
+UAD MXR Flanger-Doubler: Authorized for all devices
+UAD Little Labs VOG Bass Enhancer: Authorized for all devices
+UAD Ampex ATR-102 Tape Recorder: Authorized for all devices
+UAD bx_digital V2 EQ: Demo not started
+UAD SPL Vitalizer MK2-T: Demo not started
+UAD Lexicon 224 Digital Reverb: Authorized for all devices
+UAD SSL 4000 E Legacy Channel Strip: Authorized for all devices
+UAD SSL 4000 G Legacy Bus Compressor: Authorized for all devices
+UAD Studer A800 Tape Recorder: Authorized for all devices
+UAD EP-34 Tape Echo: Authorized for all devices
+UAD Precision Enhancer Hz: Authorized for all devices
+UAD Manley Massive Passive EQ Collection: Authorized for all devices
+UAD Trident A-Range EQ: Authorized for all devices
+UAD Empirical Labs EL7 FATSO Compressor: Authorized for all devices
+UAD EMT 250 Digital Reverb: Authorized for all devices
+UAD Neve 31102 EQ: Demo not started
+UAD 4K Buss Compressor: Demo not started
+UAD 4K Channel Strip: Demo not started
+UAD Cooper Time Cube Delay: Authorized for all devices
+UAD Harrison 32C EQ: Authorized for all devices
+UAD Little Labs IBP Phase Alignment: Authorized for all devices
+UAD Moog Multimode Legacy Filter: Authorized for all devices
+UAD Precision Enhancer kHz: Authorized for all devices
+UAD dbx 160 Compressor: Authorized for all devices
+UAD SPL Transient Designer: Demo not started
+UAD Precision Buss Compressor: Authorized for all devices
+UAD Precision De-Esser: Authorized for all devices
+UAD Precision Maximizer: Authorized for all devices
+UAD Teletronix LA-3A Audio Leveler: Authorized for all devices
+UAD Neve 88RS Legacy Channel Strip: Authorized for all devices
+UAD Helios Type 69 Legacy EQ: Authorized for all devices
+UAD Neve 1081 EQ: Demo not started
+UAD Neve 33609 Stereo Limiter Compressor: Demo not started
+UAD Neve 1073 Legacy EQ: Authorized for all devices
+UAD Precision Multiband Compressor: Authorized for all devices
+UAD Precision Equalizer: Authorized for all devices
+UAD EMT 140 Plate Reverb: Authorized for all devices
+UAD Precision Limiter: Authorized for all devices
+UAD Softube Amp Room Half-Stack: Demo not started
+UAD Softube Bass Amp Room 8x10: Demo not started
+UAD Teletronix LA-2A Legacy Leveler: Authorized for all devices
+UAD UA 1176LN Legacy Limiter: Authorized for all devices
+UAD UA 1176SE Legacy Limiter: Authorized for all devices
+UAD Pultec-Pro Legacy EQ: Authorized for all devices
+UAD Fairchild 670 Legacy Limiter: Authorized for all devices
+UAD DreamVerb Room Modeler: Authorized for all devices
+UAD Cambridge EQ: Authorized for all devices
+UAD RealVerb-Pro Room Modeler: Authorized for all devices
+UAD Pultec EQP-1A Legacy EQ: Authorized for all devices
+UAD Precision Mix Rack Collection: Authorized for all devices
+UAD Roland RE-201 Tape Delay: Demo not started
+UAD Roland Dimension D Chorus: Demo not started
+UAD Roland CE-1 Chorus: Demo not started
